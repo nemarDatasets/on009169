@@ -1,28 +1,75 @@
 {
   "version": "2.0",
-  "dataset_id": "on009169",
-  "source": "openneuro",
-  "source_id": "ds009169",
+  "pipeline_stage": "validated",
   "title": "ECO/SOC",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009169.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009169",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009169",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "22.30 KB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "ECO/SOC is an EEG dataset organized in the Brain Imaging Data Structure (BIDS) format and shared through OpenNeuro (ds009169). The data are stored as BrainVision files (.vhdr, .vmrk, .eeg) with BIDS sidecar JSON and TSV files. The available documentation is minimal: the README lists only references to the BIDS conversion tool MNE-BIDS and to the EEG-BIDS specification. Details on the experimental paradigm, participants, and recording procedures are not provided in the source metadata.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "electrophysiology"
+    },
+    {
+      "term": "BrainVision"
+    },
+    {
+      "term": "OpenNeuro"
+    }
+  ],
+  "source_hash": "a1f0f6d3823056fa7438b0f5599f6f0873ad8c5c2420af622c3849043b3f441e"
 }
