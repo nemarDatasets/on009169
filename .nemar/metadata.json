@@ -2,12 +2,24 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECO/SOC",
+  "description": "ECO/SOC is an EEG dataset organized in the Brain Imaging Data Structure (BIDS) format. The README provides only references to the BIDS conversion tools and specification, so details on the experimental paradigm and participants are not given in the available documentation.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "electrophysiology"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009169.v1.0.0",
@@ -36,12 +48,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "22.30 KB (3 files)"
+    "29.06 GB (358 files)"
   ],
   "formats": [
     ".eeg",
@@ -52,24 +64,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "description": "ECO/SOC is an EEG dataset organized in the Brain Imaging Data Structure (BIDS) format and shared through OpenNeuro (ds009169). The data are stored as BrainVision files (.vhdr, .vmrk, .eeg) with BIDS sidecar JSON and TSV files. The available documentation is minimal: the README lists only references to the BIDS conversion tool MNE-BIDS and to the EEG-BIDS specification. Details on the experimental paradigm, participants, and recording procedures are not provided in the source metadata.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "electrophysiology"
-    },
-    {
-      "term": "BrainVision"
-    },
-    {
-      "term": "OpenNeuro"
-    }
   ],
   "source_hash": "a1f0f6d3823056fa7438b0f5599f6f0873ad8c5c2420af622c3849043b3f441e"
 }
